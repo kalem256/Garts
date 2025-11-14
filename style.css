@@ -213,6 +213,12 @@
             color: #ff6b35;
             margin-bottom: 1rem;
         }
+        .icons{
+            transition: transform 0.15s;
+        }
+        .icons:hover{
+            transform: scale(1.2);
+        }
         .icon{
           color: #ff6b35;
           transition: transform 0.15s;
